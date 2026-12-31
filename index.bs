@@ -694,7 +694,7 @@ The <dfn method for=FileSystemDirectoryEntry>getDirectory(|path|, |options|, |su
     1. If |options|'s {{FileSystemFlags/create}} member is true,
         [=queue a task=] to [=invoke=] |errorCallback| (if given) with « a
         newly [=exception/created=] "{{SecurityError}}" {{DOMException}} »
-        and "`report`, and abort these steps.
+        and "`report`", and abort these steps.
 
     1. Let |path| be the result of [=resolving a
         relative path=] with [=/this=]'s [=full path=]
