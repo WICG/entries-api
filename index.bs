@@ -158,7 +158,7 @@ note:
 An <dfn id=entry-concept>entry</dfn> is either a <dfn>file entry</dfn>
 or a <dfn>directory entry</dfn>.
 
-An [=entry=] has an <dfn for=entry>name</dfn> (a [=/name=]) and a
+An [=entry=] has a <dfn for=entry>name</dfn> (a [=/name=]) and a
 <dfn>full path</dfn> (an [=absolute path=]).
 
 An [=entry=] also has a <dfn for=entry>root</dfn>, which is an
