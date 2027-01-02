@@ -220,7 +220,7 @@ perform the following steps. They return an [=absolute path=].
 
 <div algorithm>
 
-To <dfn>evaluate a path</dfn> with |directory| (an [=root directory=])
+To <dfn>evaluate a path</dfn> with |directory| (a [=root directory=])
 and |path| (an [=absolute path=]), perform the following steps. They
 return a [=file=], [=directory=], or failure.
 
